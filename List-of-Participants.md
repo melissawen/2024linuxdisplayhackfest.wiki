@@ -3,4 +3,3 @@
 Name           | Topics of interest          | Arrival Date/Time (or remote) | Departure Date/Time (or remote) | Vegetarian/Vegan ?
 ---------------|-----------------------------|-------------------------------|---------------------------------|--------------------
 Melissa Wen (Igalia) | HDR/Color/VRR (kernel)| TBD (in-person)               | TBD (in-person)                 | No
-Melissa Wen (Igalia) | HDR/Color/VRR (kernel)| TBD (in-person)               | TBD (in-person)                 | No
