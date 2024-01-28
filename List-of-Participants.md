@@ -4,3 +4,4 @@ Name                       | Topics of interest       | Arrival Date/Time (or re
 ---------------------------|--------------------------|-------------------------------|---------------------------------|------------------
 Melissa Wen (Igalia)       | HDR/Color/VRR (kernel)   | TBD (in-person)               | TBD (in-person)                 | No
 Pekka Paalanen (Collabora) | Color Management and HDR | Remote                        | Remote                          | N/A
+Xaver Hugl (Blue Systems)  | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
