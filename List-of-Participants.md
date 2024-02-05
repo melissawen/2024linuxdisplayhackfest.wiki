@@ -8,3 +8,4 @@ Melissa Wen (Igalia)           | HDR/Color/VRR (kernel)   | TBD (in-person)     
 Pekka Paalanen (Collabora)     | Color Management and HDR | Remote                        | Remote                          | N/A
 Victoria Brekenfeld (System76) | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
+Dor Askayo                     | Mutter/VRR               | TBD (in person or remote)     | TBD (in person or remote)       | No
