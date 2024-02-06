@@ -14,5 +14,9 @@ From 2023 Display Next hackfest:
 - Post-blending Color Pipeline
 
 #### Frame timing and VRR
+- Frame timing
+   - Limitations of uAPI
+   - Current user space solutions
+   - Brainstorm better uAPI
 
 #### Display control
