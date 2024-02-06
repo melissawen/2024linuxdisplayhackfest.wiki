@@ -2,7 +2,7 @@
 
 Name                           | Topics of interest       | Arrival Date/Time (or remote) | Departure Date/Time (or remote) | Vegetarian/Vegan ?
 -------------------------------|--------------------------|-------------------------------|---------------------------------|------------------
-Dor Askayo                     | Mutter/VRR               | TBD (in person or remote)     | TBD (in person or remote)       | No
+Dor Askayo                     | Mutter/VRR/Frame timing  | TBD (in person or remote)     | TBD (in person or remote)       | No
 Georges Stavracas (Igalia)     | Mutter / GNOME Shell     | TBD (in-person)               | TBD (in-person)                 | Yes (vegan)
 Liviu Dudau (Arm)              | HDR/Colour/VRR (kernel)  | TBD (in-person)               | TBD (in-person)                 | No
 Michel Dänzer (Red Hat)        | Mutter/Mesa              | TBD (in person or remote)     | TBD (in person or remote)       | No
