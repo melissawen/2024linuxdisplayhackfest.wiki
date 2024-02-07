@@ -2,21 +2,30 @@
 
 From 2023 Display Next hackfest:
 
-### KMS properties
-
-#### HDR/KMS Color Management (long term) 
+### KMS Color/HDR
 - Proposal with new DRM object type:
    - Presentation of GPU-vendors features (?)
    - Status-update (?)
-- HDR / Color Use-cases
-- Wayland protocols
-- Color testing/CI
 - Post-blending Color Pipeline
+- HDR / Color Use-cases
 
-#### Frame timing and VRR
+### Color/HDR testing/CI
+- VKMS status-update (?)
+- Chamelium boards, video capture
+
+### Wayland
+- color-management protocol status-update
+- color-representation and video playback
+
+### Frame timing and VRR
 - Frame timing
    - Limitations of uAPI
    - Current user space solutions
    - Brainstorm better uAPI
+- KMS commit and buffer-readiness deadlines
+- split upload/apply commits
 
-#### Display control
+### Display control
+- HDR signalling status-update
+- backlight status-update
+- EDID and DDC/CI
