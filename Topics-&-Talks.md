@@ -22,6 +22,7 @@ From 2023 Display Next hackfest:
    - Limitations of uAPI
    - Current user space solutions
    - Brainstorm better uAPI
+- Cursor/overlay plane updates with VRR
 - KMS commit and buffer-readiness deadlines
 - split upload/apply commits
 
