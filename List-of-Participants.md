@@ -9,7 +9,7 @@ Liviu Dudau (Arm)              | HDR/Colour/VRR (kernel)  | TBD (in-person)     
 Michel Dänzer (Red Hat)        | Mutter/Mesa              | TBD (in person or remote)     | TBD (in person or remote)       | No
 Melissa Wen (Igalia)           | HDR/Color/VRR (kernel)   | TBD (in-person)               | TBD (in-person)                 | No
 Pekka Paalanen (Collabora)     | Color Management and HDR | Remote                        | Remote                          | N/A
+Robert Mader (Collabora)       | Wayland/HDR/Comp.+Clients| TBD (in person)               | TBD (in person)                 | Yes
+Sebastian Wick (Red Hat)       | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Victoria Brekenfeld (System76) | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
-Sebastian Wick (Red Hat)       | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
-Robert Mader (Collabora)       | Wayland/HDR/Comp.+Clients| TBD (in person)               | TBD (in person)                 | Yes
