@@ -13,3 +13,4 @@ Robert Mader (Collabora)       | Wayland/HDR/Comp.+Clients| TBD (in person)     
 Sebastian Wick (Red Hat)       | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Victoria Brekenfeld (System76) | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
+Shashank Sharma (AMD)          | HDR/Color/VRR            | TBD (in preson)               | TBD (in preson)                 | No
