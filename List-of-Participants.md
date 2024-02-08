@@ -4,6 +4,7 @@ Name                           | Topics of interest       | Arrival Date/Time (o
 -------------------------------|--------------------------|-------------------------------|---------------------------------|------------------
 Dor Askayo                     | Mutter/VRR/Frame timing  | TBD (in person or remote)     | TBD (in person or remote)       | No
 Georges Stavracas (Igalia)     | Mutter / GNOME Shell     | TBD (in-person)               | TBD (in-person)                 | Yes (vegan)
+Leandro Ribeiro (Collabora)    | Color Management and HDR | Remote                        | Remote                          | N/A
 Liviu Dudau (Arm)              | HDR/Colour/VRR (kernel)  | TBD (in-person)               | TBD (in-person)                 | No
 Michel Dänzer (Red Hat)        | Mutter/Mesa              | TBD (in person or remote)     | TBD (in person or remote)       | No
 Melissa Wen (Igalia)           | HDR/Color/VRR (kernel)   | TBD (in-person)               | TBD (in-person)                 | No
