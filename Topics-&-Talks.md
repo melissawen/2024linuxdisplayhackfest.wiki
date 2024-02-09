@@ -30,3 +30,6 @@ From 2023 Display Next hackfest:
 - HDR signalling status-update
 - backlight status-update
 - EDID and DDC/CI
+
+### Multi-plane support in compositors
+- Underlay strategy for video and gaming use-cases
