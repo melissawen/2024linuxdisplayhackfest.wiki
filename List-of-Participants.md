@@ -15,4 +15,4 @@ Sebastian Wick (Red Hat)       | HDR/Color/VRR            | TBD (in person)     
 Shashank Sharma (AMD)          | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Victoria Brekenfeld (System76) | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
-Samuel Iglesias (Igalia)       | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
+Samuel Iglesias (Igalia)       | Event coordination       | TBD (in person)               | TBD (in person)                 | No
