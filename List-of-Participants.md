@@ -2,6 +2,7 @@
 
 Name                           | Topics of interest       | Arrival Date/Time (or remote) | Departure Date/Time (or remote) | Vegetarian/Vegan ?
 -------------------------------|--------------------------|-------------------------------|---------------------------------|------------------
+Abhinav Kumar (Qualcomm Innovation Center Inc.) | HDR/Color | Remote                      | Remote                          | N/A
 Dor Askayo                     | Mutter/VRR/Frame timing  | TBD (in person or remote)     | TBD (in person or remote)       | No
 Georges Stavracas (Igalia)     | Mutter / GNOME Shell     | TBD (in-person)               | TBD (in-person)                 | Yes (vegan)
 Leandro Ribeiro (Collabora)    | Color Management and HDR | Remote                        | Remote                          | N/A
@@ -11,6 +12,6 @@ Melissa Wen (Igalia)           | HDR/Color/VRR (kernel)   | TBD (in-person)     
 Pekka Paalanen (Collabora)     | Color Management and HDR | Remote                        | Remote                          | N/A
 Robert Mader (Collabora)       | Wayland/HDR/Comp.+Clients| TBD (in person)               | TBD (in person)                 | Yes
 Sebastian Wick (Red Hat)       | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
+Shashank Sharma (AMD)          | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Victoria Brekenfeld (System76) | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
-Shashank Sharma (AMD)          | HDR/Color/VRR            | TBD (in preson)               | TBD (in preson)                 | No
