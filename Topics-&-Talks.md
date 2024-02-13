@@ -6,6 +6,8 @@ From 2023 Display Next hackfest:
 - Proposal with new DRM object type:
    - Presentation of GPU-vendors features
    - Status-update
+     - [[RFC PATCH v3 00/23] Color Pipeline API w/ VKMS](https://lore.kernel.org/dri-devel/20231108163647.106853-1-harry.wentland@amd.com/)
+     - [[PATCH 00/28] Plane Color Pipeline support for Intel platforms](https://lore.kernel.org/dri-devel/20240213064835.139464-1-uma.shankar@intel.com/)
 - Post-blending Color Pipeline
 - HDR / Color Use-cases
 
@@ -14,8 +16,8 @@ From 2023 Display Next hackfest:
 - Chamelium boards, video capture
 
 ### Wayland
-- color-management protocol status-update
-- color-representation and video playback
+- color-management protocol status-update: https://gitlab.freedesktop.org/wayland/wayland-protocols/-/merge_requests/14
+- color-representation and video playback: https://gitlab.freedesktop.org/wayland/wayland-protocols/-/merge_requests/183
 
 ## Display control
 - HDR signalling status-update
