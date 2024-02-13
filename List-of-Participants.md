@@ -16,3 +16,4 @@ Shashank Sharma (AMD)          | HDR/Color/VRR            | TBD (in person)     
 Victoria Brekenfeld (System76) | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Samuel Iglesias (Igalia)       | Event coordination       | TBD (in person)               | TBD (in person)                 | No
+Martin Stransky (Red Hat)      | HDR/Firefox              | Remote                        | Remote                          | N/A
