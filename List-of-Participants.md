@@ -18,3 +18,6 @@ Sebastian Wick (Red Hat)       | HDR/Color/VRR            | TBD (in person)     
 Shashank Sharma (AMD)          | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Victoria Brekenfeld (System76) | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
+Uma Shankar (Intel)            | HDR/Color/VRR            | TBD (in person or remote)     | TBD (in person or remote)       | N/A
+Chaitanya Borah (Intel)        | HDR/Color/VRR            | TBD (in person or remote)     | TBD (in person or remote)       | N/A
+Naveen Kumar (Intel)           | Mutter/Wayland/HDR       | TBD (in person or remote)     | TBD (in person or remote)       | N/A
