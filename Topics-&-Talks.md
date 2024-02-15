@@ -35,3 +35,8 @@ From 2023 Display Next hackfest:
 - Cursor/overlay plane updates with VRR
 - KMS commit and buffer-readiness deadlines
 - split upload/apply commits
+
+## Power Saving vs Color/Latency
+- ABM (adaptive backlight management)
+- PSR1 latencies
+- How do we let drivers optimize for (a significant amount of) power, while being able to conserve color accuracy or latency requirements of the compositor?
