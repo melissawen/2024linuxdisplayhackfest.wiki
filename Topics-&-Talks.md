@@ -40,3 +40,13 @@ From 2023 Display Next hackfest:
 - ABM (adaptive backlight management)
 - PSR1 latencies
 - How do we let drivers optimize for (a significant amount of) power, while being able to conserve color accuracy or latency requirements of the compositor?
+
+## Content-Adaptive Scaling & Sharpening
+- Content Adaptive Scalers are being added to display HW
+   - https://wccftech.com/intel-lunar-lake-igpu-xe2-battlemage-architecture-feature-adaptive-sharpening-filter-tech/
+   - https://patchwork.freedesktop.org/series/129889/
+- While Intel's current proposal merely covers sharpening one could imagine this to be broader, akin to AMD FSR or NVidia DLSS in the future
+- What's the best way to handle that?
+- Add new drm_colorop for content adaptive scaling?
+- Algorithms tend to be proprietary
+- Introduce drm_colorop objects that don't have a clear mathematical definition but only an on/off switch, with maybe other (strength?) params?
