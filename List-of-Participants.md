@@ -21,3 +21,4 @@ Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | TBD (in person)     
 Uma Shankar (Intel)            | HDR/Color/VRR            | TBD (in person or remote)     | TBD (in person or remote)       | N/A
 Chaitanya Borah (Intel)        | HDR/Color/VRR            | TBD (in person or remote)     | TBD (in person or remote)       | N/A
 Naveen Kumar (Intel)           | Mutter/Wayland/HDR       | TBD (in person or remote)     | TBD (in person or remote)       | N/A
+Joan Torres (SUSE)             | Wayland/HDR/Mesa         | TBD (in person)               | TBD (in person)                 | No
