@@ -24,3 +24,4 @@ Naveen Kumar (Intel)           | Mutter/Wayland/HDR       | TBD (in person or re
 Joan Torres (SUSE)             | Wayland/HDR/Mesa         | TBD (in person)               | TBD (in person)                 | No
 Niels De Graef (Red Hat)       | HDR/Color/VRR/Mutter     | Remote                        | Remote                          | N/A
 Harry Wentland                 | HDR/Color/KMS/Power      | TBD (hopefully in person)     | TBD (hopefully in person)       | No
+Mario Limonciello (AMD)        | Power                    | TBD (in person or remote)     | TBD (in person or remote)       | No
