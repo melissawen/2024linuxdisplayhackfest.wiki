@@ -51,7 +51,7 @@ From 2023 Display Next hackfest:
 - Algorithms tend to be proprietary
 - Introduce drm_colorop objects that don't have a clear mathematical definition but only an on/off switch, with maybe other (strength?) params?
 
-### Display Mux
+## Display Mux
 - Some laptops have muxes that allow switching of the embedded panel between the integrated GPU and the discrete GPU
 - On Windows there exist proprietary vendor solutions, as well as an OS-designed solution to make this happen seamlessly
 - Let's discuss how we can facilitate a seamless/atomic hand-off between drivers, alongside the mux switching, on Linux desktops
