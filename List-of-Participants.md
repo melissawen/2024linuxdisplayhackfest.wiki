@@ -16,6 +16,7 @@ Robert Mader (Collabora)       | Wayland/HDR/Comp.+Clients| TBD (in person)     
 Samuel Iglesias (Igalia)       | Event coordination       | TBD (in person)               | TBD (in person)                 | No
 Sebastian Wick (Red Hat)       | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Shashank Sharma (AMD)          | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
+Simon Ser (SourceHut)          | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Victoria Brekenfeld (System76) | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Uma Shankar (Intel)            | HDR/Color/VRR            | TBD (in person or remote)     | TBD (in person or remote)       | N/A
