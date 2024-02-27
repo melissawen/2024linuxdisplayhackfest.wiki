@@ -5,11 +5,12 @@ From 2023 Display Next hackfest:
 ## KMS Color/HDR
 - Proposal with new DRM object type:
    - Presentation of GPU-vendors features
-   - Status-update
-     - [[RFC PATCH v3 00/23] Color Pipeline API w/ VKMS](https://lore.kernel.org/dri-devel/20231108163647.106853-1-harry.wentland@amd.com/)
-     - [[PATCH 00/28] Plane Color Pipeline support for Intel platforms](https://lore.kernel.org/dri-devel/20240213064835.139464-1-uma.shankar@intel.com/)
-- Post-blending Color Pipeline
+   - Status-update of plane color management pipeline
+     - AMD: [[RFC PATCH v4 00/42] Color Pipeline API w/ VKMS](https://lore.kernel.org/dri-devel/20240226211100.100108-1-harry.wentland@amd.com/)
+     - Intel: [[PATCH 00/28] Plane Color Pipeline support for Intel platforms](https://lore.kernel.org/dri-devel/20240213064835.139464-1-uma.shankar@intel.com/)
 - HDR / Color Use-cases
+   - Google/ChromeOS GFX view about HDR/per-plane color management and VKMS
+- Post-blending Color Pipeline
 
 ### Color/HDR testing/CI
 - VKMS status-update
