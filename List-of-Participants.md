@@ -14,6 +14,7 @@ Mario Limonciello (AMD)        | Power                    | TBD (in person or re
 Marti Maria (Little CMS)       | Color Management         | Remote                        | Remote                          | N/A
 Martin Stransky (Red Hat)      | HDR/Firefox              | Remote                        | Remote                          | N/A
 Michel Dänzer (Red Hat)        | Mutter/Mesa              | TBD (in person or remote)     | TBD (in person or remote)       | No
+Miguel Casas-Sanchez (Google)  | HDR/Color management     | TBD (in person or remote)     | TBD (in person or remote)       | -
 Melissa Wen (Igalia)           | HDR/Color/VRR (kernel)   | TBD (in-person)               | TBD (in-person)                 | No
 Naveen Kumar (Intel)           | Mutter/Wayland/HDR       | TBD (in person or remote)     | TBD (in person or remote)       | N/A
 Niels De Graef (Red Hat)       | HDR/Color/VRR/Mutter     | Remote                        | Remote                          | N/A
