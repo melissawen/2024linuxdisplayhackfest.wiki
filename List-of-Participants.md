@@ -3,6 +3,7 @@
 Name                           | Topics of interest       | Arrival Date/Time (or remote) | Departure Date/Time (or remote) | Vegetarian/Vegan ?
 -------------------------------|--------------------------|-------------------------------|---------------------------------|------------------
 Abhinav Kumar (Qualcomm Innovation Center Inc.) | HDR/Color | Remote                      | Remote                          | N/A
+Alex Goins (NVIDIA)            | HDR/Color                | TBD (hopefully in person)     | TBD (hopefully in person)       | N/A
 Chaitanya Borah (Intel)        | HDR/Color/VRR            | TBD (in person or remote)     | TBD (in person or remote)       | N/A
 Christopher Braga (Qualcomm)   | HDR/Color/VRR            | TBD (hopefully in person)     | TBD (hopefully  in person)      | No (but peanut / nut allergy)
 Dor Askayo                     | Mutter/VRR/Frame timing  | TBD (in person or remote)     | TBD (in person or remote)       | No
