@@ -18,7 +18,7 @@ Marti Maria (Little CMS)       | Color Management         | Remote              
 Martin Stransky (Red Hat)      | HDR/Firefox              | Remote                        | Remote                          | N/A
 Michel Dänzer (Red Hat)        | Mutter/Mesa              | TBD (in person or remote)     | TBD (in person or remote)       | No
 Miguel Casas-Sanchez (Google)  | HDR/Color management     | TBD (in person or remote)     | TBD (in person or remote)       | -
-Melissa Wen (Igalia)           | HDR/Color/VRR (kernel)   | TBD (in-person)               | TBD (in-person)                 | No
+Melissa Wen (Igalia)           | HDR/Color/VRR (kernel)   | 12/05 (in-person)             | TBD (in-person)                 | No
 Naveen Kumar (Intel)           | Mutter/Wayland/HDR       | TBD (in person or remote)     | TBD (in person or remote)       | N/A
 Niels De Graef (Red Hat)       | HDR/Color/VRR/Mutter     | Remote                        | Remote                          | N/A
 Pekka Paalanen (Collabora)     | Color Management and HDR | Remote                        | Remote                          | N/A
@@ -27,7 +27,9 @@ Samuel Iglesias (Igalia)       | Event coordination       | TBD (in person)     
 Sebastian Wick (Red Hat)       | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Shashank Sharma (AMD)          | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Simon Ser (SourceHut)          | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
+Pichika Uday Kiran (AMD)       | HDR/Color Management/VRR | Remote                        | Remote                          | N/A
 Uma Shankar (Intel)            | HDR/Color/VRR            | TBD (in person or remote)     | TBD (in person or remote)       | N/A
 Victoria Brekenfeld (System76) | HDR/Color/VRR            | 13.05.                        | 17.05.                          | No
+Vikas Korjani (AMD)            | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Jonas Ådahl (Red Hat)          | HDR/Color/VRR            | Remote                        | Remote                          | N/A
