@@ -9,7 +9,7 @@ Christopher Braga (Qualcomm)   | HDR/Color/VRR            | TBD (hopefully in pe
 David Turner (Raspberry Pi)    | Color/Firefox/Wayland    | TBD (in person)               | TBD (in person)                 | No
 Dor Askayo                     | Mutter/VRR/Frame timing  | TBD (in person or remote)     | TBD (in person or remote)       | No
 Georges Stavracas (Igalia)     | Mutter / GNOME Shell     | TBD (in-person)               | TBD (in-person)                 | Yes (vegan)
-Harry Wentland                 | HDR/Color/KMS/Power      | TBD (hopefully in person)     | TBD (hopefully in person)       | No
+Harry Wentland                 | HDR/Color/KMS/Power      | 13/05 (in-person)             | 17/05                           | No
 Joan Torres (SUSE)             | Wayland/HDR/Mesa         | TBD (in person)               | TBD (in person)                 | No
 Leandro Ribeiro (Collabora)    | Color Management and HDR | Remote                        | Remote                          | N/A
 Liviu Dudau (Arm)              | HDR/Colour/VRR (kernel)  | TBD (in-person)               | TBD (in-person)                 | No
