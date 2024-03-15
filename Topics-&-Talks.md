@@ -56,3 +56,8 @@ From 2023 Display Next hackfest:
 - Some laptops have muxes that allow switching of the embedded panel between the integrated GPU and the discrete GPU
 - On Windows there exist proprietary vendor solutions, as well as an OS-designed solution to make this happen seamlessly
 - Let's discuss how we can facilitate a seamless/atomic hand-off between drivers, alongside the mux switching, on Linux desktops
+
+## Real time scheduling & async KMS API
+- Using real time scheduling for handling KMS update scheduling opens up many possibilities, e.g. lower latency input feedback, potentially better VRR handling, buffer synchronization before handing to KMS
+- Biggest hurdle right now is "async" uAPI usage sometimes block for a substantial amount of time (10+ frames) which in the worst case causes SIGKILL
+- Drivers ideally should try hard to avoid blocking on async calls, or otherwise mark the process as waiting, when waiting for something
