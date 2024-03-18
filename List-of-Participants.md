@@ -23,7 +23,7 @@ Naveen Kumar (Intel)           | Mutter/Wayland/HDR       | TBD (in person or re
 Niels De Graef (Red Hat)       | HDR/Color/VRR/Mutter     | Remote                        | Remote                          | N/A
 Pekka Paalanen (Collabora)     | Color Management and HDR | Remote                        | Remote                          | N/A
 Robert Mader (Collabora)       | Wayland/HDR/Comp.+Clients| TBD (in person)               | TBD (in person)                 | Yes
-Samuel Iglesias (Igalia)       | Event coordination       | TBD (in person)               | TBD (in person)                 | No
+Samuel Iglesias (Igalia)       | Event coordination       | 14/05 (in person)             | 16/05                           | No
 Sebastian Wick (Red Hat)       | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Shashank Sharma (AMD)          | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Sriharsha PV (AMD)             | HDR/Color/VRR            | Remote                        | Remote                          | N/A
