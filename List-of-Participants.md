@@ -34,3 +34,4 @@ Victoria Brekenfeld (System76) | HDR/Color/VRR            | 13.05.              
 Vikas Korjani (AMD)            | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Jonas Ådahl (Red Hat)          | HDR/Color/VRR            | Remote                        | Remote                          | N/A
+Leo Li (AMD)                   | Wayland/HDR/MPO/Power    | TBD (in person)               | TBD (in person)                 | No
