@@ -5,7 +5,7 @@ Name                           | Topics of interest       | Arrival Date/Time (o
 Abhinav Kumar (Qualcomm Innovation Center Inc.) | HDR/Color | Remote                      | Remote                          | N/A
 Alex Goins (NVIDIA)            | HDR/Color                | TBD (hopefully in person)     | TBD (hopefully in person)       | N/A
 Chaitanya Borah (Intel)        | HDR/Color/VRR            | TBD (in person or remote)     | TBD (in person or remote)       | N/A
-Christopher Braga (Qualcomm)   | HDR/Color/VRR            | TBD (hopefully in person)     | TBD (hopefully  in person)      | No (but peanut / nut allergy)
+Christopher Braga (Qualcomm)   | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 David Turner (Raspberry Pi)    | Color/Firefox/Wayland    | TBD (in person)               | TBD (in person)                 | No
 Dor Askayo                     | Mutter/VRR/Frame timing  | TBD (in person or remote)     | TBD (in person or remote)       | No
 Georges Stavracas (Igalia)     | Mutter / GNOME Shell     | TBD (in-person)               | TBD (in-person)                 | Yes (vegan)
