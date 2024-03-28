@@ -1,0 +1,37 @@
+## Possible Attendees
+
+Name                           | Topics of interest       | Arrival Date/Time (or remote) | Departure Date/Time (or remote) | Vegetarian/Vegan ?
+-------------------------------|--------------------------|-------------------------------|---------------------------------|------------------
+Abhinav Kumar (Qualcomm Innovation Center Inc.) | HDR/Color | Remote                      | Remote                          | N/A
+Alex Goins (NVIDIA)            | HDR/Color                | TBD (hopefully in person)     | TBD (hopefully in person)       | N/A
+Chaitanya Borah (Intel)        | HDR/Color/VRR            | TBD (in person or remote)     | TBD (in person or remote)       | N/A
+Christopher Braga (Qualcomm)   | HDR/Color/VRR            | Remote                        | Remote                          | N/A
+David Turner (Raspberry Pi)    | Color/Firefox/Wayland    | TBD (in person)               | TBD (in person)                 | No
+Dor Askayo                     | Mutter/VRR/Frame timing  | TBD (in person or remote)     | TBD (in person or remote)       | No
+Georges Stavracas (Igalia)     | Mutter / GNOME Shell     | TBD (in-person)               | TBD (in-person)                 | Yes (vegan)
+Harry Wentland                 | HDR/Color/KMS/Power      | 13/05 (in-person)             | 17/05                           | No
+Joan Torres (SUSE)             | Wayland/HDR/Mesa         | TBD (in person)               | TBD (in person)                 | No
+Leandro Ribeiro (Collabora)    | Color Management and HDR | Remote                        | Remote                          | N/A
+Liviu Dudau (Arm)              | HDR/Colour/VRR (kernel)  | TBD (in-person)               | TBD (in-person)                 | No
+Mario Limonciello (AMD)        | Power                    | TBD (in person or remote)     | TBD (in person or remote)       | No
+Marti Maria (Little CMS)       | Color Management         | Remote                        | Remote                          | N/A
+Martin Stransky (Red Hat)      | HDR/Firefox              | Remote                        | Remote                          | N/A
+Michel Dänzer (Red Hat)        | Mutter/Mesa              | TBD (in person or remote)     | TBD (in person or remote)       | No
+Miguel Casas-Sanchez (Google)  | HDR/Color management     | TBD (in person or remote)     | TBD (in person or remote)       | -
+Melissa Wen (Igalia)           | HDR/Color/VRR (kernel)   | 12/05 (in-person)             | TBD (in-person)                 | No
+Naveen Kumar (Intel)           | Mutter/Wayland/HDR       | TBD (in person or remote)     | TBD (in person or remote)       | N/A
+Niels De Graef (Red Hat)       | HDR/Color/VRR/Mutter     | Remote                        | Remote                          | N/A
+Pekka Paalanen (Collabora)     | Color Management and HDR | Remote                        | Remote                          | N/A
+Robert Mader (Collabora)       | Wayland/HDR/Comp.+Clients| TBD (in person)               | TBD (in person)                 | Yes
+Samuel Iglesias (Igalia)       | Event coordination       | 14/05 (in person)             | 16/05                           | No
+Sebastian Wick (Red Hat)       | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
+Shashank Sharma (AMD)          | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
+Sriharsha PV (AMD)             | HDR/Color/VRR            | Remote                        | Remote                          | N/A
+Simon Ser (SourceHut)          | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
+Pichika Uday Kiran (AMD)       | HDR/Color Management/VRR | Remote                        | Remote                          | N/A
+Uma Shankar (Intel)            | HDR/Color/VRR            | TBD (in person or remote)     | TBD (in person or remote)       | N/A
+Victoria Brekenfeld (System76) | HDR/Color/VRR            | 13.05.                        | 17.05.                          | No
+Vikas Korjani (AMD)            | HDR/Color/VRR            | Remote                        | Remote                          | N/A
+Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
+Jonas Ådahl (Red Hat)          | HDR/Color/VRR            | Remote                        | Remote                          | N/A
+Leo Li (AMD)                   | Wayland/HDR/MPO/Power    | TBD (in person)               | TBD (in person)                 | No
