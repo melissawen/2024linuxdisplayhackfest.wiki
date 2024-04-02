@@ -11,7 +11,9 @@ Dor Askayo                     | Mutter/VRR/Frame timing  | TBD (in person or re
 Georges Stavracas (Igalia)     | Mutter / GNOME Shell     | TBD (in-person)               | TBD (in-person)                 | Yes (vegan)
 Harry Wentland                 | HDR/Color/KMS/Power      | 13/05 (in-person)             | 17/05                           | No
 Joan Torres (SUSE)             | Wayland/HDR/Mesa         | TBD (in person)               | TBD (in person)                 | No
+Jonas Ådahl (Red Hat)          | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Leandro Ribeiro (Collabora)    | Color Management and HDR | Remote                        | Remote                          | N/A
+Leo Li (AMD)                   | Wayland/HDR/MPO/Power    | TBD (in person)               | TBD (in person)                 | No
 Liviu Dudau (Arm)              | HDR/Colour/VRR (kernel)  | TBD (in-person)               | TBD (in-person)                 | No
 Mario Limonciello (AMD)        | Power                    | TBD (in person or remote)     | TBD (in person or remote)       | No
 Marti Maria (Little CMS)       | Color Management         | Remote                        | Remote                          | N/A
@@ -33,5 +35,3 @@ Uma Shankar (Intel)            | HDR/Color/VRR            | TBD (remote)        
 Victoria Brekenfeld (System76) | HDR/Color/VRR            | 13.05.                        | 17.05.                          | No
 Vikas Korjani (AMD)            | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
-Jonas Ådahl (Red Hat)          | HDR/Color/VRR            | Remote                        | Remote                          | N/A
-Leo Li (AMD)                   | Wayland/HDR/MPO/Power    | TBD (in person)               | TBD (in person)                 | No
