@@ -27,6 +27,8 @@ From 2023 Display Next hackfest:
 
 ## Multi-plane support in compositors
 - Underlay strategy for video and gaming use-cases
+- Can we improve the KMS Plane UAPI to simplify the plane arrangement problem?
+- Is a shared plane arrangement algorithm desired? And if so, how should it be defined? (a shared library like libliftoff, kms uapi docs, or both?) How much of it should be defined vs. left for independent implementations to decide?
 
 ## Frame timing and VRR
 - Frame timing
