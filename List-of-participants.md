@@ -13,7 +13,7 @@ Harry Wentland (AMD)           | HDR/Color/KMS/Power      | 13/05 (in-person)   
 Joan Torres (SUSE)             | Wayland/HDR/Mesa         | TBD (in person)               | TBD (in person)                 | No
 Jonas Ådahl (Red Hat)          | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Leandro Ribeiro (Collabora)    | Color Management and HDR | Remote                        | Remote                          | N/A
-Leo Li (AMD)                   | Wayland/HDR/MPO/Power    | TBD (in person)               | TBD (in person)                 | No
+Leo Li (AMD)                   | Wayland/HDR/MPO/Power    | 13/05                         | 17/05                           | No
 Liviu Dudau (Arm)              | HDR/Colour/VRR (kernel)  | TBD (in-person)               | TBD (in-person)                 | No
 Mario Limonciello (AMD)        | Power                    | TBD (in person or remote)     | TBD (in person or remote)       | No
 Marti Maria (Little CMS)       | Color Management         | Remote                        | Remote                          | N/A
