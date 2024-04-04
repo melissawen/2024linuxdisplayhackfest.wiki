@@ -7,9 +7,9 @@ Alex Goins (NVIDIA)            | HDR/Color                | TBD (hopefully in pe
 Chaitanya Borah (Intel)        | HDR/Color/VRR            | TBD (remote)                  | TBD (remote)                    | N/A
 Christopher Braga (Qualcomm)   | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 David Turner (Raspberry Pi)    | Color/Firefox/Wayland    | TBD (in person)               | TBD (in person)                 | No
-Dor Askayo                     | Mutter/VRR/Frame timing  | TBD (in person or remote)     | TBD (in person or remote)       | No
+Dor Askayo (Red Hat)           | Mutter/VRR/Frame timing  | TBD (in person or remote)     | TBD (in person or remote)       | No
 Georges Stavracas (Igalia)     | Mutter / GNOME Shell     | TBD (in-person)               | TBD (in-person)                 | Yes (vegan)
-Harry Wentland                 | HDR/Color/KMS/Power      | 13/05 (in-person)             | 17/05                           | No
+Harry Wentland (AMD)           | HDR/Color/KMS/Power      | 13/05 (in-person)             | 17/05                           | No
 Joan Torres (SUSE)             | Wayland/HDR/Mesa         | TBD (in person)               | TBD (in person)                 | No
 Jonas Ådahl (Red Hat)          | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Leandro Ribeiro (Collabora)    | Color Management and HDR | Remote                        | Remote                          | N/A
@@ -24,13 +24,14 @@ Melissa Wen (Igalia)           | HDR/Color/VRR (kernel)   | 12/05 (in-person)   
 Naveen Kumar (Intel)           | Mutter/Wayland/HDR       | TBD (remote)                  | TBD (remote)                    | N/A
 Niels De Graef (Red Hat)       | HDR/Color/VRR/Mutter     | Remote                        | Remote                          | N/A
 Pekka Paalanen (Collabora)     | Color Management and HDR | Remote                        | Remote                          | N/A
+Pichika Uday Kiran (AMD)       | HDR/Color Management/VRR | Remote                        | Remote                          | N/A
 Robert Mader (Collabora)       | Wayland/HDR/Comp.+Clients| TBD (in person)               | TBD (in person)                 | Yes
 Samuel Iglesias (Igalia)       | Event coordination       | 14/05 (in person)             | 16/05                           | No
 Sebastian Wick (Red Hat)       | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Shashank Sharma (AMD)          | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
 Sriharsha PV (AMD)             | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Simon Ser (SourceHut)          | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
-Pichika Uday Kiran (AMD)       | HDR/Color Management/VRR | Remote                        | Remote                          | N/A
+Tian Mengge (GravityXR)        | HDR/Color Management     | TBD (in person or remote)     | TBD (in person or remote)       | N/A
 Uma Shankar (Intel)            | HDR/Color/VRR            | TBD (remote)                  | TBD (remote)                    | N/A
 Victoria Brekenfeld (System76) | HDR/Color/VRR            | 13.05.                        | 17.05.                          | No
 Vikas Korjani (AMD)            | HDR/Color/VRR            | Remote                        | Remote                          | N/A
