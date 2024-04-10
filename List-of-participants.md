@@ -36,3 +36,4 @@ Uma Shankar (Intel)            | HDR/Color/VRR            | TBD (remote)        
 Victoria Brekenfeld (System76) | HDR/Color/VRR            | 13.05.                        | 17.05.                          | No
 Vikas Korjani (AMD)            | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
+Felipe Erias (Igalia)          | HDR/Color/VRR            | Remote                        | Remote                          | No
