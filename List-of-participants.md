@@ -6,8 +6,10 @@ Abhinav Kumar (Qualcomm Innovation Center Inc.) | HDR/Color | Remote            
 Alex Goins (NVIDIA)            | HDR/Color                | TBD (hopefully in person)     | TBD (hopefully in person)       | N/A
 Chaitanya Borah (Intel)        | HDR/Color/VRR            | TBD (remote)                  | TBD (remote)                    | N/A
 Christopher Braga (Qualcomm)   | HDR/Color/VRR            | Remote                        | Remote                          | N/A
+Christopher Cameron (Google)   | HDR/Color management     | 13/05 (in person)             | 16/05 (in person)               | -
 David Turner (Raspberry Pi)    | Color/Firefox/Wayland    | TBD (in person)               | TBD (in person)                 | No
 Dor Askayo (Red Hat)           | Mutter/VRR/Frame timing  | TBD (in person or remote)     | TBD (in person or remote)       | No
+Felipe Erias (Igalia)          | HDR/Color/VRR            | Remote                        | Remote                          | No
 Georges Stavracas (Igalia)     | Mutter / GNOME Shell     | TBD (in-person)               | TBD (in-person)                 | Yes (vegan)
 Harry Wentland (AMD)           | HDR/Color/KMS/Power      | 13/05 (in-person)             | 17/05                           | No
 Joan Torres (SUSE)             | Wayland/HDR/Mesa         | TBD (in person)               | TBD (in person)                 | No
@@ -36,4 +38,3 @@ Uma Shankar (Intel)            | HDR/Color/VRR            | TBD (remote)        
 Victoria Brekenfeld (System76) | HDR/Color/VRR            | 13.05.                        | 17.05.                          | No
 Vikas Korjani (AMD)            | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
-Felipe Erias (Igalia)          | HDR/Color/VRR            | Remote                        | Remote                          | No
