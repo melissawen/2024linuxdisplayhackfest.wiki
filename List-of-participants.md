@@ -30,7 +30,7 @@ Pichika Uday Kiran (AMD)       | HDR/Color Management/VRR | Remote              
 Robert Mader (Collabora)       | Wayland/HDR/Comp.+Clients| 13/05                         | 17/05                           | Yes (preferably vegan)
 Samuel Iglesias (Igalia)       | Event coordination       | 14/05 (in person)             | 16/05                           | No
 Sebastian Wick (Red Hat)       | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
-Shashank Sharma (AMD)          | HDR/Color/VRR            | TBD (in person)               | TBD (in person)                 | No
+Shashank Sharma (AMD)          | HDR/Color/VRR            | Remote                        | Remote                          | No
 Sriharsha PV (AMD)             | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Simon Ser (SourceHut)          | HDR/Color/VRR            | TBD (remote)                  | TBD (remote)                    | No
 Tian Mengge (GravityXR)        | HDR/Color Management     | TBD (in person or remote)     | TBD (in person or remote)       | N/A
