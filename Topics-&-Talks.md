@@ -8,7 +8,9 @@ From 2023 Display Next hackfest:
    - Status-update of plane color management pipeline
      - AMD: [[RFC PATCH v4 00/42] Color Pipeline API w/ VKMS](https://lore.kernel.org/dri-devel/20240226211100.100108-1-harry.wentland@amd.com/)
      - Intel: [[PATCH 00/28] Plane Color Pipeline support for Intel platforms](https://lore.kernel.org/dri-devel/20240213064835.139464-1-uma.shankar@intel.com/)
-- HDR / Color Use-cases
+- HDR in practice
+   - HDR gainmap images and how we should think of HDR
+   - HDR images and video: Pain points and wish lists
    - Google/ChromeOS GFX view about HDR/per-plane color management and VKMS
 - Post-blending Color Pipeline
 
@@ -17,6 +19,7 @@ From 2023 Display Next hackfest:
 - Chamelium boards, video capture
 
 ### Wayland
+- APIs provided by Wayland and how they can be used to achieve better color management for applications
 - color-management protocol status-update: https://gitlab.freedesktop.org/wayland/wayland-protocols/-/merge_requests/14
 - color-representation and video playback: https://gitlab.freedesktop.org/wayland/wayland-protocols/-/merge_requests/183
 
@@ -25,10 +28,12 @@ From 2023 Display Next hackfest:
 - backlight status-update
 - EDID and DDC/CI
 
-## Multi-plane support in compositors
-- Underlay, overlay, or mixed strategy for video and gaming use-cases
-- Can we improve the KMS Plane UAPI to simplify the plane arrangement problem?
-- Is a shared plane arrangement algorithm desired? And if so, how should it be defined? (a shared library like libliftoff, kms uapi docs, or both?) How much of it should be defined vs. left for independent implementations to decide?
+## Strategies for video and gaming use-cases
+- Multi-plane support in compositors
+  - Underlay, overlay, or mixed strategy for video and gaming use-cases
+  - Can we improve the KMS Plane UAPI to simplify the plane arrangement problem?
+  - Is a shared plane arrangement algorithm desired? And if so, how should it be defined? (a shared library like libliftoff, kms uapi docs, or both?) How much of it should be defined vs. left for independent implementations to decide?
+- Hardware overlays for HDR video
 
 ## Frame timing and VRR
 - Frame timing
