@@ -6,7 +6,7 @@ Abhinav Kumar (Qualcomm Innovation Center Inc.) | HDR/Color | Remote            
 Alex Goins (NVIDIA)            | HDR/Color                | TBD (in person)               | TBD (in person)                 | No
 Chaitanya Borah (Intel)        | HDR/Color/VRR            | TBD (remote)                  | TBD (remote)                    | N/A
 Christopher Braga (Qualcomm)   | HDR/Color/VRR            | Remote                        | Remote                          | N/A
-Christopher Cameron (Google)   | HDR/Color management     | 13/05 (in person)             | 17/05 (in person)               | -
+Christopher Cameron (Google)   | HDR/Color management     | 13/05 (in person)             | 17/05 (in person)               | No
 David Turner (Raspberry Pi)    | Color/Firefox/Wayland    | 13/05 (in person)             | 17/05 (in person)               | No
 Dor Askayo (Red Hat)           | Mutter/VRR/Frame timing  | TBD (in person or remote)     | TBD (in person or remote)       | No
 Felipe Erias (Igalia)          | HDR/Color/VRR            | Remote                        | Remote                          | No
