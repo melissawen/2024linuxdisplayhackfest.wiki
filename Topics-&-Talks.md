@@ -15,7 +15,7 @@ From 2023 Display Next hackfest:
 - Post-blending Color Pipeline
 
 ### Color/HDR testing/CI
-- VKMS status-update
+- VKMS status-update and future plans
 - Chamelium boards, video capture
 
 ### Wayland
