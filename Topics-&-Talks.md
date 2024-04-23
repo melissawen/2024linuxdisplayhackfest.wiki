@@ -8,7 +8,7 @@ From 2023 Display Next hackfest:
    - Status-update of plane color management pipeline
      - AMD: [[RFC PATCH v4 00/42] Color Pipeline API w/ VKMS](https://lore.kernel.org/dri-devel/20240226211100.100108-1-harry.wentland@amd.com/)
      - Intel: [[PATCH 00/28] Plane Color Pipeline support for Intel platforms](https://lore.kernel.org/dri-devel/20240213064835.139464-1-uma.shankar@intel.com/)
-- HDR in practice
+- Color/HDR use-cases
    - HDR gainmap images and how we should think of HDR
    - HDR images and video: Pain points and wish lists
    - Google/ChromeOS GFX view about HDR/per-plane color management and VKMS
