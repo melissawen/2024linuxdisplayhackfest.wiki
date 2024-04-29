@@ -17,6 +17,7 @@ Jonas Ådahl (Red Hat)          | HDR/Color/VRR            | Remote             
 Leandro Ribeiro (Collabora)    | Color Management and HDR | Remote                        | Remote                          | N/A
 Leo Li (AMD)                   | Wayland/HDR/MPO/Power    | 13/05 (in-person)             | 17/05 (in-person)               | No
 Liviu Dudau (Arm)              | HDR/Colour/VRR (kernel)  | 13/05 (in-person)             | 17/05 (in-person)               | No
+Louis Chauvet                  | HDR/VRR/Display Control  | 13/05 (in person)             | 17/05 (in person)               | No
 Mario Limonciello (AMD)        | Power                    | TBD (in person)               | TBD (in person)                 | No
 Marti Maria (Little CMS)       | Color Management         | Remote                        | Remote                          | N/A
 Martin Stransky (Red Hat)      | HDR/Firefox              | Remote                        | Remote                          | N/A
@@ -27,8 +28,8 @@ Naveen Kumar (Intel)           | Mutter/Wayland/HDR       | TBD (remote)        
 Niels De Graef (Red Hat)       | HDR/Color/VRR/Mutter     | Remote                        | Remote                          | N/A
 Pekka Paalanen (Collabora)     | Color Management and HDR | Remote                        | Remote                          | N/A
 Pichika Uday Kiran (AMD)       | HDR/Color Management/VRR | Remote                        | Remote                          | N/A
-Robert Mader (Collabora)       | Wayland/HDR/Comp.+Clients| 13/05                         | 17/05                           | Yes (preferably vegan)
-Samuel Iglesias (Igalia)       | Event coordination       | 14/05 (in person)             | 16/05 (in-person)               | No
+Robert Mader (Collabora)       | Wayland/HDR/Comp.+Clients| 13/05 (in person)             | 17/05 (in person)               | Yes (preferably vegan)
+Samuel Iglesias (Igalia)       | Event coordination       | 14/05 (in person)             | 15/05 (in-person)               | No
 Sebastian Wick (Red Hat)       | HDR/Color/VRR            | 13/05 (in person)             | TBD (in person)                 | No
 Shashank Sharma (AMD)          | HDR/Color/VRR            | Remote                        | Remote                          | No
 Sriharsha PV (AMD)             | HDR/Color/VRR            | Remote                        | Remote                          | N/A
