@@ -17,7 +17,7 @@ Jonas Ådahl (Red Hat)          | HDR/Color/VRR            | Remote             
 Leandro Ribeiro (Collabora)    | Color Management and HDR | Remote                        | Remote                          | N/A
 Leo Li (AMD)                   | Wayland/HDR/MPO/Power    | 13/05 (in-person)             | 17/05 (in-person)               | No
 Liviu Dudau (Arm)              | HDR/Colour/VRR (kernel)  | 13/05 (in-person)             | 17/05 (in-person)               | No
-Louis Chauvet                  | HDR/VRR/Display Control  | 13/05 (in person)             | 17/05 (in person)               | No
+Louis Chauvet (Bootlin)        | HDR/VRR/Display Control  | 13/05 (in person)             | 17/05 (in person)               | No
 Mario Limonciello (AMD)        | Power                    | TBD (in person)               | TBD (in person)                 | No
 Marti Maria (Little CMS)       | Color Management         | Remote                        | Remote                          | N/A
 Martin Stransky (Red Hat)      | HDR/Firefox              | Remote                        | Remote                          | N/A
