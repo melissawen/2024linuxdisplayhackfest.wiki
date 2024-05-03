@@ -21,9 +21,10 @@ Louis Chauvet (Bootlin)        | HDR/VRR/Display Control  | 13/05 (in person)   
 Mario Limonciello (AMD)        | Power                    | TBD (in person)               | TBD (in person)                 | No
 Marti Maria (Little CMS)       | Color Management         | Remote                        | Remote                          | N/A
 Martin Stransky (Red Hat)      | HDR/Firefox              | Remote                        | Remote                          | N/A
+Melissa Wen (Igalia)           | HDR/Color/VRR (kernel)   | 12/05 (in-person)             | TBD (in-person)                 | No
 Michel Dänzer (Red Hat)        | Mutter/Mesa              | Remote                        | Remote                          | No
 Miguel Casas-Sanchez (Google)  | HDR/Color management     | Remote                        | Remote                          | -
-Melissa Wen (Igalia)           | HDR/Color/VRR (kernel)   | 12/05 (in-person)             | TBD (in-person)                 | No
+Mitulkumar Golani              | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Naveen Kumar (Intel)           | Mutter/Wayland/HDR       | TBD (remote)                  | TBD (remote)                    | N/A
 Niels De Graef (Red Hat)       | HDR/Color/VRR/Mutter     | Remote                        | Remote                          | N/A
 Pekka Paalanen (Collabora)     | Color Management and HDR | Remote                        | Remote                          | N/A
