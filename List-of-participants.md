@@ -24,7 +24,7 @@ Martin Stransky (Red Hat)      | HDR/Firefox              | Remote              
 Melissa Wen (Igalia)           | HDR/Color/VRR (kernel)   | 12/05 (in-person)             | TBD (in-person)                 | No
 Michel Dänzer (Red Hat)        | Mutter/Mesa              | Remote                        | Remote                          | No
 Miguel Casas-Sanchez (Google)  | HDR/Color management     | Remote                        | Remote                          | -
-Mitulkumar Golani              | HDR/Color/VRR            | Remote                        | Remote                          | N/A
+Mitulkumar Golani (Intel)      | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Naveen Kumar (Intel)           | Mutter/Wayland/HDR       | TBD (remote)                  | TBD (remote)                    | N/A
 Niels De Graef (Red Hat)       | HDR/Color/VRR/Mutter     | Remote                        | Remote                          | N/A
 Pekka Paalanen (Collabora)     | Color Management and HDR | Remote                        | Remote                          | N/A
