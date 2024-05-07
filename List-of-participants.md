@@ -35,7 +35,7 @@ Sebastian Wick (Red Hat)       | HDR/Color/VRR            | 13/05 (in person)   
 Shashank Sharma (AMD)          | HDR/Color/VRR            | Remote                        | Remote                          | No
 Sriharsha PV (AMD)             | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Simon Ser                      | HDR/Color/VRR            | TBD (remote)                  | TBD (remote)                    | No
-Tian Mengge (GravityXR)        | HDR/Color Management     | TBD (in person or remote)     | TBD (in person or remote)       | N/A
+Tian Mengge (GravityXR)        | HDR/Color Management     | 13/05                         | 17/05                           | N/A
 Uma Shankar (Intel)            | HDR/Color/VRR            | TBD (remote)                  | TBD (remote)                    | N/A
 Victoria Brekenfeld (System76) | HDR/Color/VRR            | 13/05                         | 17/05                           | No
 Vikas Korjani (AMD)            | HDR/Color/VRR            | Remote                        | Remote                          | N/A
