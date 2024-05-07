@@ -37,6 +37,7 @@ Sriharsha PV (AMD)             | HDR/Color/VRR            | Remote              
 Simon Ser                      | HDR/Color/VRR            | Remote                        | Remote                          | No
 Tian Mengge (GravityXR)        | HDR/Color Management     | 13/05 (in person)             | 17/05 (in person)               | No
 Uma Shankar (Intel)            | HDR/Color/VRR            | Remote                        | Remote                          | N/A
+Victor Jaquez (Igalia)         | HDR/Color Management     | 13/05 (in person)             | 17/05 (in person)               | Vegan
 Victoria Brekenfeld (System76) | HDR/Color/VRR            | 13/05 (in person)             | 17/05 (in person)               | No
 Vikas Korjani (AMD)            | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Xaver Hugl (Blue Systems)      | HDR/Color/VRR            | 13/05 (in person)             | 17/05 (in person)               | No
