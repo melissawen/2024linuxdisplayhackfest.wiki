@@ -12,6 +12,7 @@ Dor Askayo (Red Hat)           | Mutter/VRR/Frame timing  | TBD (in person or re
 Felipe Erias (Igalia)          | HDR/Color/VRR            | Remote                        | Remote                          | No
 Georges Stavracas (Igalia)     | Mutter / GNOME Shell     | 12/05 (in-person)             | TBD (in-person)                 | Yes (vegan)
 Harry Wentland (AMD)           | HDR/Color/KMS/Power      | 13/05 (in-person)             | 17/05                           | No
+Jiri Koten                     | HDR/Color Management     | Remote                        | Remote                          | N/A
 Joan Torres (SUSE)             | Wayland/HDR/Mesa         | TBD (in person)               | TBD (in person)                 | No
 Jonas Ådahl (Red Hat)          | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Leandro Ribeiro (Collabora)    | Color Management and HDR | Remote                        | Remote                          | N/A
