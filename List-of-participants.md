@@ -8,7 +8,7 @@ Chaitanya Borah (Intel)        | HDR/Color/VRR            | Remote              
 Christopher Braga (Qualcomm)   | HDR/Color/VRR            | Remote                        | Remote                          | N/A
 Christopher Cameron (Google)   | HDR/Color management     | 13/05 (in person)             | 17/05 (in person)               | No
 David Turner (Raspberry Pi)    | Color/Firefox/Wayland    | 13/05 (in person)             | 17/05 (in person)               | No
-Dor Askayo (Red Hat)           | Mutter/VRR/Frame timing  | TBD (in person or remote)     | TBD (in person or remote)       | No
+Dor Askayo                     | Mutter/VRR/Frame timing  | TBD (in person or remote)     | TBD (in person or remote)       | No
 Felipe Erias (Igalia)          | HDR/Color/VRR            | Remote                        | Remote                          | No
 Georges Stavracas (Igalia)     | Mutter / GNOME Shell     | 12/05 (in-person)             | TBD (in-person)                 | Yes (vegan)
 Harry Wentland (AMD)           | HDR/Color/KMS/Power      | 13/05 (in-person)             | 17/05                           | No
